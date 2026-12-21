@@ -4,11 +4,13 @@
     "tsEnumNames": [
         "VISIT",
         "WAIT" ,
-        "UNACCOUNTABLE_TIME" 
+        "UNACCOUNTABLE_TIME",
+        "SITE_READINESS"
     ],
     "enum": [
         "visit",
         "wait",
-        "unaccountable time"
+        "unaccountable time",
+        "site readiness"
     ]
   }

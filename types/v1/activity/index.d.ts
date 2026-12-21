@@ -27,7 +27,8 @@ export interface ActivitySchema {
 export enum ActivityType {
   VISIT = "visit",
   WAIT = "wait",
-  UNACCOUNTABLE_TIME = "unaccountable time"
+  UNACCOUNTABLE_TIME = "unaccountable time",
+  SITE_READINESS = "site readiness"
 }
 export enum TestStationTypes {
   ATF = "atf",
